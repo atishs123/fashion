@@ -1,0 +1,49 @@
+.bridal-hero{
+  min-height: 45vh;
+  position: relative;
+}
+.bridal-hero::before{
+  content:"";
+  position:absolute; inset:0;
+  background: rgba(0,0,0,.45);
+}
+.bridal-hero .container{
+  position: relative; z-index: 2;
+}
+.card .card-img-top{
+  aspect-ratio: 3 / 4;
+  object-fit: cover;
+}
+.product-card .card{
+  transition: all .2s ease;
+}
+.product-card .card:hover{
+  transform: translateY(-4px);
+  box-shadow: 0 1rem 2rem rgba(0,0,0,.08)!important;
+}
+
+.bridal-header {
+  background-size: cover;
+  background-position: center;
+  color: white;
+  text-shadow: 0 1px 3px rgba(0,0,0,0.6);
+}
+.hero-banner {
+  background: url('https://www.adobomagazine.com/wp-content/uploads/2025/01/Shangri-La-Eros-New-Delhi-hero.jpg') center center / cover no-repeat;
+  height: 70vh;
+  min-height: 400px;
+  position: relative;
+  overflow: hidden;
+}
+
+.hero-banner::before {
+  content: "";
+  position: absolute;
+  inset: 0;
+  background: rgba(0, 0, 0, 0.5); /* Dark overlay */
+  z-index: 1;
+}
+
+.hero-banner .container {
+  z-index: 2;
+}

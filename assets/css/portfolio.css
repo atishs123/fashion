@@ -1,0 +1,76 @@
+#portfolioHero {
+  position: relative;
+  height: 60vh;
+  padding: 40px 0;
+}
+
+#portfolioHero::before {
+  content: "";
+  position: absolute;
+  top: 0; left: 0;
+  width: 100%;
+  height: 100%;
+  background-color: rgba(227, 22, 22, 0.5); /* 👈 50% black overlay */
+  z-index: 1;
+}
+
+#portfolioHero .container {
+  position: relative;
+  z-index: 2;
+  color: #fff;
+}
+.btn-group .btn {
+  margin: 5px;
+  border-radius: 30px;
+  padding: 8px 20px;
+  font-weight: 500;
+
+  
+}
+
+
+
+
+
+
+
+/* Common Card Style */
+.custom-card,
+.bts-img,
+.client-card {
+  height: 350px;
+  overflow: hidden;
+  position: relative;
+  border-radius: 10px;
+}
+
+.custom-card img,
+.bts-img img,
+.client-card img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  border-radius: 10px;
+}
+
+/* Overlay on Hover */
+.overlay {
+  position: absolute;
+  top: 0; left: 0;
+  width: 100%;
+  height: 100%;
+  background: rgba(0, 0, 0, 0.5);
+  opacity: 0;
+  transition: opacity 0.3s ease-in-out;
+  border-radius: 10px;
+}
+
+.custom-card:hover .overlay {
+  opacity: 1;
+}
+
+/* Optional: Card Body Styling */
+.card-body {
+  text-align: center;
+  background: #fff;
+}
